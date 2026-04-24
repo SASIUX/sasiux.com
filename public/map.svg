@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="mbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6F7F9"/>
+      <stop offset="1" stop-color="#EDEFF3"/>
+    </linearGradient>
+    <radialGradient id="ringA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#DC2626" stop-opacity="0"/>
+      <stop offset="0.8" stop-color="#DC2626" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#DC2626" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#mbg)"/>
+
+  <!-- Light-mode map base -->
+  <!-- Roads -->
+  <g stroke="#D4D7DE" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M 0 500 Q 400 420 800 480 T 1600 500"/>
+    <path d="M 800 0 L 820 300 L 760 550 L 700 800 L 680 1000"/>
+    <path d="M 0 720 L 400 700 L 700 740 L 1000 720 L 1600 700"/>
+    <path d="M 300 0 L 320 220 L 280 420 L 320 620 L 300 1000"/>
+    <path d="M 1200 0 L 1180 300 L 1220 560 L 1180 820 L 1200 1000"/>
+  </g>
+
+  <!-- Minor roads -->
+  <g stroke="#E4E7ED" stroke-width="3" fill="none">
+    <path d="M 0 280 L 1600 280"/>
+    <path d="M 0 880 L 1600 880"/>
+    <path d="M 500 0 L 500 1000"/>
+    <path d="M 1000 0 L 1000 1000"/>
+  </g>
+
+  <!-- Building blocks -->
+  <g fill="#DCE0E6">
+    <rect x="80" y="110" width="180" height="130" rx="4"/>
+    <rect x="80" y="340" width="140" height="100" rx="4"/>
+    <rect x="90" y="600" width="160" height="90" rx="4"/>
+    <rect x="550" y="100" width="180" height="130" rx="4"/>
+    <rect x="590" y="340" width="130" height="80" rx="4"/>
+    <rect x="540" y="820" width="200" height="110" rx="4"/>
+    <rect x="1050" y="110" width="120" height="130" rx="4"/>
+    <rect x="1030" y="350" width="140" height="90" rx="4"/>
+    <rect x="1060" y="580" width="120" height="120" rx="4"/>
+    <rect x="1040" y="830" width="140" height="100" rx="4"/>
+    <rect x="1290" y="120" width="180" height="120" rx="4"/>
+    <rect x="1300" y="370" width="140" height="80" rx="4"/>
+    <rect x="1290" y="830" width="160" height="110" rx="4"/>
+  </g>
+
+  <!-- Parks / green zones -->
+  <g fill="#E3EFE2">
+    <rect x="380" y="360" width="110" height="180" rx="12"/>
+    <rect x="850" y="610" width="160" height="130" rx="12"/>
+  </g>
+
+  <!-- Alert pulse rings at center -->
+  <circle cx="800" cy="500" r="240" fill="url(#ringA)"/>
+  <circle cx="800" cy="500" r="180" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.6">
+    <animate attributeName="r" values="160;200;160" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Proximity radius visualization (blue ring around target) -->
+  <circle cx="800" cy="500" r="120" fill="none" stroke="#378ADD" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.45"/>
+  <text x="920" y="500" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#378ADD" opacity="0.8">RADIUS · 2.5 KM</text>
+
+  <!-- Emergency building callout -->
+  <circle cx="800" cy="500" r="16" fill="#DC2626"/>
+  <circle cx="800" cy="500" r="6" fill="#FFFFFF"/>
+  <rect x="820" y="464" width="210" height="68" rx="10" fill="#0A0A0A"/>
+  <text x="836" y="484" font-family="ui-sans-serif, system-ui" font-size="10" fill="#F59300" letter-spacing="2" font-weight="700">EMERGENCY</text>
+  <text x="836" y="504" font-family="ui-sans-serif, system-ui" font-size="14" fill="#FFFFFF" font-weight="600">Prestige Cosmopolitan, T3</text>
+  <text x="836" y="522" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#FECACA">#EM-2840 · 00:02:41</text>
+
+  <!-- Technician pins -->
+  <g>
+    <!-- Tech Manoj (recommended — has halo) -->
+    <circle cx="700" cy="580" r="28" fill="#378ADD" opacity="0.15"/>
+    <circle cx="700" cy="580" r="18" fill="#378ADD" opacity="0.25"/>
+    <rect x="684" y="564" width="32" height="32" fill="#378ADD" transform="rotate(45 700 580)"/>
+    <text x="700" y="586" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="13" fill="#FFFFFF" font-weight="700">M</text>
+    <rect x="620" y="620" width="160" height="46" rx="8" fill="#FFFFFF" stroke="#378ADD" stroke-width="2"/>
+    <text x="632" y="638" font-family="ui-sans-serif, system-ui" font-size="11" fill="#378ADD" font-weight="700">RECOMMENDED</text>
+    <text x="632" y="656" font-family="ui-sans-serif, system-ui" font-size="12" fill="#0A0A0A" font-weight="600">Manoj · 2.1 km · 6 min</text>
+
+    <!-- Tech Rahul -->
+    <rect x="924" y="424" width="24" height="24" fill="#378ADD" transform="rotate(45 936 436)"/>
+    <text x="936" y="440" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="11" fill="#FFFFFF" font-weight="700">R</text>
+    <rect x="960" y="420" width="140" height="36" rx="6" fill="#FFFFFF" stroke="#D4D7DE" stroke-width="1"/>
+    <text x="972" y="443" font-family="ui-sans-serif, system-ui" font-size="12" fill="#0A0A0A">Rahul · 3.8 km · 11 min</text>
+
+    <!-- Tech Arjun -->
+    <rect x="1088" y="688" width="24" height="24" fill="#378ADD" transform="rotate(45 1100 700)"/>
+    <text x="1100" y="704" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="11" fill="#FFFFFF" font-weight="700">A</text>
+    <rect x="940" y="680" width="140" height="36" rx="6" fill="#FFFFFF" stroke="#D4D7DE" stroke-width="1"/>
+    <text x="952" y="703" font-family="ui-sans-serif, system-ui" font-size="12" fill="#0A0A0A">Arjun · 5.4 km · 14 min</text>
+
+    <!-- Tech Priya (busy — greyed) -->
+    <rect x="384" y="264" width="24" height="24" fill="#9CA3AF" transform="rotate(45 396 276)"/>
+    <text x="396" y="280" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="11" fill="#FFFFFF" font-weight="700">P</text>
+    <rect x="420" y="260" width="150" height="36" rx="6" fill="#FFFFFF" stroke="#D4D7DE" stroke-width="1"/>
+    <text x="432" y="283" font-family="ui-sans-serif, system-ui" font-size="12" fill="#9CA3AF">Priya · Busy · ETA 42 min</text>
+  </g>
+
+  <!-- Top control bar -->
+  <rect x="40" y="40" width="480" height="56" rx="12" fill="#FFFFFF" stroke="#D4D7DE" stroke-width="1"/>
+  <circle cx="68" cy="68" r="10" fill="#DC2626"/>
+  <circle cx="68" cy="68" r="14" fill="#DC2626" opacity="0.2"/>
+  <text x="90" y="65" font-family="ui-sans-serif, system-ui" font-size="12" fill="#6B7280" letter-spacing="2">DISPATCH</text>
+  <text x="90" y="82" font-family="ui-sans-serif, system-ui" font-size="14" fill="#0A0A0A" font-weight="700">#EM-2840 · Prestige Cosmopolitan, T3</text>
+  <text x="500" y="76" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#DC2626" font-weight="700">00:02:41</text>
+
+  <!-- Bottom action drawer -->
+  <rect x="40" y="856" width="880" height="108" rx="16" fill="#FFFFFF" stroke="#D4D7DE" stroke-width="1"/>
+  <text x="60" y="884" font-family="ui-sans-serif, system-ui" font-size="11" fill="#6B7280" letter-spacing="2" font-weight="700">ALGORITHMIC MATCH · 4 WEIGHTED FACTORS</text>
+
+  <g font-family="ui-sans-serif, system-ui">
+    <!-- Factor bars -->
+    <text x="60" y="916" font-size="11" fill="#6B7280">GPS Proximity</text>
+    <rect x="60" y="924" width="160" height="4" rx="2" fill="#E4E7ED"/>
+    <rect x="60" y="924" width="140" height="4" rx="2" fill="#378ADD"/>
+    <text x="220" y="930" font-size="10" fill="#0A0A0A" font-weight="600">87%</text>
+
+    <text x="280" y="916" font-size="11" fill="#6B7280">Workload (0–3)</text>
+    <rect x="280" y="924" width="160" height="4" rx="2" fill="#E4E7ED"/>
+    <rect x="280" y="924" width="120" height="4" rx="2" fill="#378ADD"/>
+    <text x="440" y="930" font-size="10" fill="#0A0A0A" font-weight="600">1 / 3</text>
+
+    <text x="500" y="916" font-size="11" fill="#6B7280">V60 Certified</text>
+    <rect x="500" y="924" width="160" height="4" rx="2" fill="#E4E7ED"/>
+    <rect x="500" y="924" width="160" height="4" rx="2" fill="#16A34A"/>
+    <text x="660" y="930" font-size="10" fill="#16A34A" font-weight="600">YES</text>
+
+    <text x="720" y="916" font-size="11" fill="#6B7280">Avg Resolution</text>
+    <rect x="720" y="924" width="160" height="4" rx="2" fill="#E4E7ED"/>
+    <rect x="720" y="924" width="132" height="4" rx="2" fill="#378ADD"/>
+    <text x="880" y="930" font-size="10" fill="#0A0A0A" font-weight="600">7m</text>
+  </g>
+
+  <!-- Big dispatch button -->
+  <rect x="940" y="856" width="320" height="108" rx="16" fill="#0A0A0A"/>
+  <text x="1100" y="898" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="12" fill="#9CA3AF" letter-spacing="2" font-weight="700">ONE CLICK · SMS + APP + ROUTE</text>
+  <text x="1100" y="932" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="18" fill="#FFFFFF" font-weight="700">DISPATCH MANOJ →</text>
+
+  <!-- Zoom / layer controls -->
+  <rect x="1500" y="40" width="60" height="188" rx="12" fill="#FFFFFF" stroke="#D4D7DE" stroke-width="1"/>
+  <text x="1530" y="74" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="20" fill="#0A0A0A" font-weight="300">+</text>
+  <line x1="1514" y1="88" x2="1546" y2="88" stroke="#E4E7ED"/>
+  <text x="1530" y="112" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="20" fill="#0A0A0A" font-weight="300">−</text>
+  <line x1="1514" y1="128" x2="1546" y2="128" stroke="#E4E7ED"/>
+  <circle cx="1530" cy="150" r="7" fill="none" stroke="#0A0A0A" stroke-width="1.5"/>
+  <circle cx="1530" cy="150" r="2" fill="#0A0A0A"/>
+  <line x1="1514" y1="168" x2="1546" y2="168" stroke="#E4E7ED"/>
+  <rect x="1522" y="182" width="16" height="12" fill="none" stroke="#0A0A0A" stroke-width="1.5" rx="1"/>
+  <line x1="1526" y1="188" x2="1534" y2="188" stroke="#0A0A0A" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-bg-white: #FFFFFF;
+  --color-bg-cream: #FAFAF9;
+  --color-bg-black: #0A0A0A;
+  --color-bg-charcoal: #141414;
+  --color-glass-w: rgba(255, 255, 255, 0.08);
+  --color-glass-d: rgba(0, 0, 0, 0.25);
+  
+  --color-text-primary: #0A0A0A;
+  --color-text-p-dark: #FFFFFF;
+  --color-text-sec: #525252;
+  --color-text-muted: #A3A3A3;
+  --color-accent: #0A0A0A;
+  --color-gold: #E5B800;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    --bg-white: #FFFFFF;
+    --bg-cream: #FAFAF9;
+    --bg-black: #0A0A0A;
+    --bg-charcoal: #141414;
+    --glass-w: rgba(255,255,255,0.08);
+    --glass-d: rgba(0,0,0,0.25);
+    --text-primary: #0A0A0A;
+    --text-p-dark: #FFFFFF;
+    --text-sec: #525252;
+    --text-muted: #A3A3A3;
+    --accent: #0A0A0A;
+    --gold: #E5B800;
+  }
+  
+  html, body {
+    @apply antialiased scroll-smooth;
+    font-family: var(--font-sans);
+    cursor: none; /* For magnetic custom cursor */
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--bg-white);
+    color: var(--text-primary);
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--text-p-dark);
+  }
+  
+  /* Magnetic cursor fallback if JS fails */
+  a, button {
+    cursor: none;
+  }
+}
+
+@layer utilities {
+  .glass-card-light {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.05);
+    border-radius: 20px;
+  }
+  
+  .glass-card-dark {
+    background: var(--glass-d);
+    backdrop-filter: blur(24px) saturate(180%);
+    -webkit-backdrop-filter: blur(24px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}

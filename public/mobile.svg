@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="phoneBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1D23"/>
+      <stop offset="1" stop-color="#0A0C10"/>
+    </linearGradient>
+    <linearGradient id="screenBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#121212"/>
+    </linearGradient>
+    <linearGradient id="alertPill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DC2626"/>
+      <stop offset="1" stop-color="#B91C1C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="1200" fill="#1A1D23"/>
+
+  <!-- Phone body -->
+  <rect x="170" y="40" width="560" height="1120" rx="64" fill="url(#phoneBg)" stroke="#2A2F38" stroke-width="2"/>
+  <!-- Phone inner bezel -->
+  <rect x="190" y="60" width="520" height="1080" rx="48" fill="url(#screenBg)"/>
+  
+  <!-- Notch / dynamic island -->
+  <rect x="380" y="76" width="140" height="28" rx="14" fill="#0A0A0A"/>
+
+  <!-- Status bar -->
+  <text x="220" y="130" font-family="ui-sans-serif, system-ui" font-size="14" fill="#F5F5F7" font-weight="600">14:47</text>
+  <g transform="translate(620 118)">
+    <rect x="0" y="0" width="18" height="10" rx="2" fill="none" stroke="#F5F5F7" stroke-width="1"/>
+    <rect x="2" y="2" width="14" height="6" rx="1" fill="#F5F5F7"/>
+    <rect x="20" y="2" width="2" height="6" rx="1" fill="#F5F5F7"/>
+    <text x="-20" y="9" text-anchor="end" font-family="ui-sans-serif, system-ui" font-size="13" fill="#F5F5F7">5G</text>
+  </g>
+
+  <!-- App header bar with countdown timer -->
+  <rect x="190" y="150" width="520" height="128" fill="url(#alertPill)"/>
+  <text x="220" y="190" font-family="ui-sans-serif, system-ui" font-size="12" fill="#FECACA" letter-spacing="3" font-weight="700">ACTIVE EMERGENCY · ACCEPTED</text>
+  <text x="220" y="222" font-family="ui-sans-serif, system-ui" font-size="26" fill="#FFFFFF" font-weight="700">#EM-2840</text>
+  <text x="220" y="254" font-family="ui-sans-serif, system-ui" font-size="15" fill="#FECACA">Prestige Cosmopolitan, T3 · Lift C4</text>
+  <text x="680" y="222" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="26" fill="#FFFFFF" font-weight="700">00:02:41</text>
+  <text x="680" y="254" text-anchor="end" font-family="ui-sans-serif, system-ui" font-size="12" fill="#FECACA" letter-spacing="2">SINCE ALERT</text>
+
+  <!-- Progress: 4 steps, step 3 active -->
+  <g transform="translate(220 310)">
+    <!-- Step 1 (done) -->
+    <circle cx="0" cy="0" r="18" fill="#16A34A"/>
+    <text x="0" y="6" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" fill="#FFFFFF" font-weight="700">✓</text>
+    <text x="0" y="40" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="10" fill="#9CA3AF" letter-spacing="1" font-weight="700">ACCEPTED</text>
+
+    <!-- connector -->
+    <line x1="18" y1="0" x2="132" y2="0" stroke="#16A34A" stroke-width="3"/>
+
+    <!-- Step 2 (done) -->
+    <circle cx="150" cy="0" r="18" fill="#16A34A"/>
+    <text x="150" y="6" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" fill="#FFFFFF" font-weight="700">✓</text>
+    <text x="150" y="40" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="10" fill="#9CA3AF" letter-spacing="1" font-weight="700">CHECKED IN</text>
+
+    <!-- connector -->
+    <line x1="168" y1="0" x2="282" y2="0" stroke="#16A34A" stroke-width="3"/>
+
+    <!-- Step 3 (active) -->
+    <circle cx="300" cy="0" r="22" fill="#F59300"/>
+    <circle cx="300" cy="0" r="30" fill="#F59300" opacity="0.3">
+      <animate attributeName="r" values="22;34;22" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;0;0.4" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="300" y="6" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" fill="#FFFFFF" font-weight="700">3</text>
+    <text x="300" y="44" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="10" fill="#F59300" letter-spacing="1" font-weight="700">EVIDENCE</text>
+
+    <!-- connector -->
+    <line x1="322" y1="0" x2="432" y2="0" stroke="#2A2F38" stroke-width="3"/>
+
+    <!-- Step 4 (pending) -->
+    <circle cx="450" cy="0" r="18" fill="none" stroke="#2A2F38" stroke-width="3"/>
+    <text x="450" y="6" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="13" fill="#6B7280" font-weight="700">4</text>
+    <text x="450" y="40" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="10" fill="#6B7280" letter-spacing="1" font-weight="700">OTP VERIFY</text>
+  </g>
+
+  <!-- Main action card: Evidence upload -->
+  <rect x="220" y="400" width="460" height="260" rx="20" fill="#13161B" stroke="#F59300" stroke-width="2"/>
+  <text x="244" y="436" font-family="ui-sans-serif, system-ui" font-size="11" fill="#F59300" letter-spacing="3" font-weight="700">STEP 3 — EVIDENCE REQUIRED</text>
+  <text x="244" y="476" font-family="ui-sans-serif, system-ui" font-size="26" fill="#F5F5F7" font-weight="700">Photo of lift state</text>
+  <text x="244" y="506" font-family="ui-sans-serif, system-ui" font-size="14" fill="#9CA3AF">Minimum 2 photos. Include the model plate and current fault indicator.</text>
+
+  <!-- Big tap target -->
+  <rect x="244" y="534" width="412" height="96" rx="14" fill="#F59300"/>
+  <g transform="translate(450 582)">
+    <!-- Camera icon -->
+    <rect x="-20" y="-12" width="40" height="28" rx="4" fill="#0A0A0A"/>
+    <circle cx="0" cy="2" r="8" fill="#F59300"/>
+    <circle cx="0" cy="2" r="5" fill="#0A0A0A"/>
+  </g>
+  <text x="450" y="610" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="18" fill="#0A0A0A" font-weight="700">TAP TO CAPTURE</text>
+
+  <!-- Status indicators row -->
+  <g transform="translate(220 690)">
+    <rect x="0" y="0" width="218" height="88" rx="14" fill="#13161B" stroke="#1F232B" stroke-width="1"/>
+    <text x="16" y="26" font-family="ui-sans-serif, system-ui" font-size="10" fill="#9CA3AF" letter-spacing="2" font-weight="700">LOCATION</text>
+    <circle cx="24" cy="54" r="5" fill="#16A34A"/>
+    <text x="38" y="59" font-family="ui-sans-serif, system-ui" font-size="14" fill="#F5F5F7" font-weight="600">On-site verified</text>
+    <text x="16" y="78" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#6B7280">12.9279° N, 77.6271° E</text>
+
+    <rect x="242" y="0" width="218" height="88" rx="14" fill="#13161B" stroke="#1F232B" stroke-width="1"/>
+    <text x="258" y="26" font-family="ui-sans-serif, system-ui" font-size="10" fill="#9CA3AF" letter-spacing="2" font-weight="700">CONNECTION</text>
+    <circle cx="266" cy="54" r="5" fill="#F59300"/>
+    <text x="280" y="59" font-family="ui-sans-serif, system-ui" font-size="14" fill="#F5F5F7" font-weight="600">Offline mode</text>
+    <text x="258" y="78" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#6B7280">Will sync when online</text>
+  </g>
+
+  <!-- Passenger contact card -->
+  <rect x="220" y="800" width="460" height="96" rx="14" fill="#13161B" stroke="#1F232B" stroke-width="1"/>
+  <text x="244" y="826" font-family="ui-sans-serif, system-ui" font-size="10" fill="#9CA3AF" letter-spacing="2" font-weight="700">PASSENGER CONTACT</text>
+  <text x="244" y="852" font-family="ui-sans-serif, system-ui" font-size="15" fill="#F5F5F7" font-weight="600">2 passengers · Adult</text>
+  <text x="244" y="874" font-family="ui-sans-serif, system-ui" font-size="13" fill="#378ADD">Intercom active · Reassurance audio playing</text>
+  <!-- Call button -->
+  <rect x="560" y="816" width="96" height="64" rx="12" fill="#16A34A"/>
+  <text x="608" y="853" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" fill="#FFFFFF" font-weight="700">CALL</text>
+
+  <!-- Bottom primary action -->
+  <rect x="220" y="924" width="460" height="80" rx="16" fill="#F5F5F7"/>
+  <text x="450" y="972" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="18" fill="#0A0A0A" font-weight="700">CONTINUE TO OTP VERIFY →</text>
+
+  <!-- Bottom nav -->
+  <rect x="190" y="1036" width="520" height="104" fill="#0A0C10"/>
+  <g transform="translate(260 1080)">
+    <circle cx="0" cy="-4" r="4" fill="#F5F5F7"/>
+    <rect x="-6" y="0" width="12" height="10" rx="2" fill="#F5F5F7"/>
+    <text x="0" y="30" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="10" fill="#F5F5F7" font-weight="600">Active</text>
+  </g>
+  <g transform="translate(390 1080)">
+    <rect x="-8" y="-6" width="16" height="16" rx="3" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+    <text x="0" y="30" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="10" fill="#6B7280">Queue</text>
+  </g>
+  <g transform="translate(520 1080)">
+    <circle cx="0" cy="2" r="8" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+    <text x="0" y="30" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="10" fill="#6B7280">History</text>
+  </g>
+  <g transform="translate(650 1080)">
+    <circle cx="0" cy="2" r="6" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+    <circle cx="0" cy="-2" r="3" fill="none" stroke="#6B7280" stroke-width="1.5"/>
+    <text x="0" y="30" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="10" fill="#6B7280">Profile</text>
+  </g>
+
+  <!-- Home indicator -->
+  <rect x="370" y="1132" width="160" height="4" rx="2" fill="#F5F5F7" opacity="0.6"/>
+</svg>

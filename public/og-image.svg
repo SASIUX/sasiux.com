@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0A0A"/>
+      <stop offset="1" stop-color="#141418"/>
+    </linearGradient>
+    <radialGradient id="accentGlow" cx="85%" cy="50%" r="40%">
+      <stop offset="0" stop-color="#0551F1" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#0551F1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <rect width="1200" height="630" fill="url(#accentGlow)"/>
+
+  <!-- Subtle grid background -->
+  <g opacity="0.04" stroke="#FFFFFF" stroke-width="0.5">
+    <line x1="0" y1="105" x2="1200" y2="105"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="525" x2="1200" y2="525"/>
+    <line x1="200" y1="0" x2="200" y2="630"/>
+    <line x1="400" y1="0" x2="400" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="800" y1="0" x2="800" y2="630"/>
+    <line x1="1000" y1="0" x2="1000" y2="630"/>
+  </g>
+
+  <!-- Top-left brand -->
+  <text x="80" y="100" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#6B7280" letter-spacing="4" font-weight="600">SASIUX.COM</text>
+
+  <!-- Top-right eyebrow -->
+  <text x="1120" y="100" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="14" fill="#6B7280" letter-spacing="3" font-weight="600">SENIOR PRODUCT DESIGNER</text>
+
+  <!-- Headline -->
+  <text x="80" y="270" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="72" fill="#FFFFFF" font-weight="700" letter-spacing="-2">Aerospace engineer</text>
+  <text x="80" y="352" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="72" fill="#FFFFFF" font-weight="400" font-style="italic" letter-spacing="-2" opacity="0.75">who designs products</text>
+  <text x="80" y="434" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="72" fill="#FFFFFF" font-weight="700" letter-spacing="-2">that don't fail.</text>
+
+  <!-- Separator -->
+  <rect x="80" y="470" width="48" height="2" fill="#FFFFFF" opacity="0.4"/>
+
+  <!-- Proof strip -->
+  <g font-family="ui-sans-serif, system-ui, -apple-system, sans-serif">
+    <!-- Award -->
+    <text x="80" y="518" font-size="15" fill="#E5B800" font-weight="700">🏆  Google Play Best App '23</text>
+    <text x="80" y="540" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B7280" letter-spacing="1.5">PEPUL · 10L+ DOWNLOADS · 4.2★</text>
+
+    <!-- Divider -->
+    <line x1="440" y1="500" x2="440" y2="548" stroke="#2A2F38" stroke-width="1"/>
+
+    <!-- Enterprise -->
+    <text x="472" y="518" font-size="15" fill="#FFFFFF" font-weight="700">⚡  10 Enterprise V1s</text>
+    <text x="472" y="540" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B7280" letter-spacing="1.5">NIBAV · SOLE DESIGNER · 2024+</text>
+
+    <!-- Divider -->
+    <line x1="790" y1="500" x2="790" y2="548" stroke="#2A2F38" stroke-width="1"/>
+
+    <!-- Availability -->
+    <text x="822" y="518" font-size="15" fill="#FFFFFF" font-weight="700">📍  Chennai → EU</text>
+    <text x="822" y="540" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B7280" letter-spacing="1.5">OPEN TO AMS · BER · DUB</text>
+  </g>
+
+  <!-- Bottom URL bar -->
+  <rect x="0" y="590" width="1200" height="40" fill="#0551F1"/>
+  <text x="600" y="616" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" fill="#FFFFFF" font-weight="600" letter-spacing="1">sasiux.com  ·  sasi@sasiux.com</text>
+</svg>

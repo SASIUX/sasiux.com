@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1115"/>
+      <stop offset="1" stop-color="#080A0E"/>
+    </linearGradient>
+    <linearGradient id="alertGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DC2626"/>
+      <stop offset="1" stop-color="#B91C1C"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1D23"/>
+      <stop offset="1" stop-color="#13161B"/>
+    </linearGradient>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+
+  <!-- Top navigation bar -->
+  <rect x="0" y="0" width="1600" height="64" fill="#0A0C10"/>
+  <rect x="0" y="63" width="1600" height="1" fill="#1F232B"/>
+  <circle cx="32" cy="32" r="6" fill="#DC2626"/>
+  <circle cx="32" cy="32" r="10" fill="#DC2626" opacity="0.25"/>
+  <text x="52" y="38" font-family="ui-monospace, Menlo, monospace" font-size="13" fill="#F5F5F7" font-weight="600">LIVE · EMERGENCY DISPATCH</text>
+  <text x="300" y="38" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#6B7280">3 ACTIVE · 7 RESOLVED TODAY · AVG 4m 12s</text>
+  <text x="1480" y="38" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#9CA3AF">OP. RAJ K. · SHIFT 14:00—22:00</text>
+
+  <!-- Top strip: Active emergencies -->
+  <rect x="24" y="88" width="1552" height="96" rx="12" fill="#13161B" stroke="#DC262640" stroke-width="1"/>
+  <text x="48" y="116" font-family="ui-sans-serif, system-ui" font-size="11" fill="#9CA3AF" letter-spacing="2">ACTIVE EMERGENCIES</text>
+
+  <!-- Alert card 1 -->
+  <rect x="48" y="126" width="420" height="46" rx="8" fill="url(#alertGrad)"/>
+  <circle cx="70" cy="149" r="6" fill="#FFFFFF">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="88" y="146" font-family="ui-sans-serif, system-ui" font-size="13" fill="#FFFFFF" font-weight="700">#EM-2840 · Prestige Cosmopolitan, T3</text>
+  <text x="88" y="162" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#FECACA">STUCK · 00:02:41 · 2 passengers</text>
+
+  <!-- Alert card 2 -->
+  <rect x="488" y="126" width="420" height="46" rx="8" fill="#1A1D23" stroke="#F5930040" stroke-width="1"/>
+  <circle cx="510" cy="149" r="6" fill="#F59300"/>
+  <text x="528" y="146" font-family="ui-sans-serif, system-ui" font-size="13" fill="#F5F5F7" font-weight="600">#EM-2839 · Godrej Gardens, Block B</text>
+  <text x="528" y="162" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#9CA3AF">DOOR FAULT · 00:04:18 · Tech en route</text>
+
+  <!-- Alert card 3 -->
+  <rect x="928" y="126" width="420" height="46" rx="8" fill="#1A1D23" stroke="#F5930040" stroke-width="1"/>
+  <circle cx="950" cy="149" r="6" fill="#F59300"/>
+  <text x="968" y="146" font-family="ui-sans-serif, system-ui" font-size="13" fill="#F5F5F7" font-weight="600">#EM-2838 · Brigade Horizon, T1</text>
+  <text x="968" y="162" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#9CA3AF">OVERSPEED · 00:06:55 · Awaiting tech</text>
+
+  <!-- Left panel: Queue -->
+  <rect x="24" y="200" width="320" height="776" rx="12" fill="url(#cardGrad)" stroke="#1F232B" stroke-width="1"/>
+  <text x="48" y="232" font-family="ui-sans-serif, system-ui" font-size="11" fill="#9CA3AF" letter-spacing="2">QUEUE · SORTED BY PRIORITY</text>
+
+  <!-- Queue items -->
+  <g font-family="ui-sans-serif, system-ui">
+    <!-- P1 items -->
+    <rect x="40" y="248" width="288" height="64" rx="8" fill="#0F1115" stroke="#DC262660" stroke-width="1"/>
+    <rect x="40" y="248" width="3" height="64" rx="2" fill="#DC2626"/>
+    <text x="56" y="270" font-size="11" fill="#DC2626" font-weight="700">P1 · STUCK WITH PASSENGER</text>
+    <text x="56" y="288" font-size="13" fill="#F5F5F7" font-weight="600">#EM-2840</text>
+    <text x="56" y="304" font-size="11" fill="#6B7280">Prestige · 00:02:41</text>
+
+    <rect x="40" y="324" width="288" height="64" rx="8" fill="#0F1115" stroke="#F5930030" stroke-width="1"/>
+    <rect x="40" y="324" width="3" height="64" rx="2" fill="#F59300"/>
+    <text x="56" y="346" font-size="11" fill="#F59300" font-weight="700">P2 · DOOR FAULT</text>
+    <text x="56" y="364" font-size="13" fill="#F5F5F7" font-weight="600">#EM-2839</text>
+    <text x="56" y="380" font-size="11" fill="#6B7280">Godrej · 00:04:18</text>
+
+    <rect x="40" y="400" width="288" height="64" rx="8" fill="#0F1115" stroke="#F5930030" stroke-width="1"/>
+    <rect x="40" y="400" width="3" height="64" rx="2" fill="#F59300"/>
+    <text x="56" y="422" font-size="11" fill="#F59300" font-weight="700">P2 · OVERSPEED</text>
+    <text x="56" y="440" font-size="13" fill="#F5F5F7" font-weight="600">#EM-2838</text>
+    <text x="56" y="456" font-size="11" fill="#6B7280">Brigade · 00:06:55</text>
+
+    <rect x="40" y="476" width="288" height="56" rx="8" fill="#0F1115"/>
+    <text x="56" y="498" font-size="11" fill="#6B7280" font-weight="700">P3 · MAINTENANCE DUE</text>
+    <text x="56" y="516" font-size="12" fill="#9CA3AF">#MT-1228 · Sobha City</text>
+
+    <rect x="40" y="544" width="288" height="56" rx="8" fill="#0F1115"/>
+    <text x="56" y="566" font-size="11" fill="#6B7280" font-weight="700">P3 · CERTIFICATION EXPIRING</text>
+    <text x="56" y="584" font-size="12" fill="#9CA3AF">#CT-0914 · Purva Vantage</text>
+
+    <rect x="40" y="612" width="288" height="56" rx="8" fill="#0F1115"/>
+    <text x="56" y="634" font-size="11" fill="#6B7280" font-weight="700">P3 · ROUTINE INSPECTION</text>
+    <text x="56" y="652" font-size="12" fill="#9CA3AF">#IN-4471 · Salarpuria Greenage</text>
+  </g>
+
+  <!-- Center panel: Live map -->
+  <rect x="360" y="200" width="880" height="520" rx="12" fill="#0F1115" stroke="#1F232B" stroke-width="1"/>
+  <text x="384" y="232" font-family="ui-sans-serif, system-ui" font-size="11" fill="#9CA3AF" letter-spacing="2">LIVE MAP · BENGALURU WEST ZONE</text>
+  
+  <!-- Fake map grid -->
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="0.5">
+    <line x1="360" y1="280" x2="1240" y2="280"/>
+    <line x1="360" y1="360" x2="1240" y2="360"/>
+    <line x1="360" y1="440" x2="1240" y2="440"/>
+    <line x1="360" y1="520" x2="1240" y2="520"/>
+    <line x1="360" y1="600" x2="1240" y2="600"/>
+    <line x1="360" y1="680" x2="1240" y2="680"/>
+    <line x1="460" y1="248" x2="460" y2="720"/>
+    <line x1="580" y1="248" x2="580" y2="720"/>
+    <line x1="700" y1="248" x2="700" y2="720"/>
+    <line x1="820" y1="248" x2="820" y2="720"/>
+    <line x1="940" y1="248" x2="940" y2="720"/>
+    <line x1="1060" y1="248" x2="1060" y2="720"/>
+    <line x1="1180" y1="248" x2="1180" y2="720"/>
+  </g>
+
+  <!-- Roads -->
+  <path d="M 380 500 Q 600 420 900 460 T 1220 480" stroke="#2A2F38" stroke-width="3" fill="none"/>
+  <path d="M 500 280 L 540 380 L 620 460 L 680 580 L 740 700" stroke="#2A2F38" stroke-width="2" fill="none"/>
+  <path d="M 900 260 L 920 400 L 1000 540 L 1120 640" stroke="#2A2F38" stroke-width="2" fill="none"/>
+
+  <!-- Active alert pins -->
+  <!-- P1 pin (red, pulsing) -->
+  <circle cx="580" cy="420" r="24" fill="#DC2626" opacity="0.25">
+    <animate attributeName="r" values="20;36;20" dur="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0;0.4" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="580" cy="420" r="12" fill="#DC2626"/>
+  <circle cx="580" cy="420" r="4" fill="#FFFFFF"/>
+  <text x="580" y="400" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#FECACA" font-weight="700">#EM-2840</text>
+
+  <!-- P2 pins (amber) -->
+  <circle cx="820" cy="500" r="10" fill="#F59300"/>
+  <circle cx="820" cy="500" r="3" fill="#FFFFFF"/>
+  <circle cx="1060" cy="380" r="10" fill="#F59300"/>
+  <circle cx="1060" cy="380" r="3" fill="#FFFFFF"/>
+
+  <!-- Technician pins (blue diamonds) -->
+  <g transform="translate(680 480)">
+    <rect x="-10" y="-10" width="20" height="20" fill="#378ADD" transform="rotate(45)"/>
+    <text x="0" y="26" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#85B7EB">T · MANOJ</text>
+  </g>
+  <g transform="translate(940 560)">
+    <rect x="-10" y="-10" width="20" height="20" fill="#378ADD" transform="rotate(45)"/>
+    <text x="0" y="26" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#85B7EB">T · RAHUL</text>
+  </g>
+  <g transform="translate(1100 600)">
+    <rect x="-10" y="-10" width="20" height="20" fill="#378ADD" transform="rotate(45)"/>
+    <text x="0" y="26" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#85B7EB">T · ARJUN</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="384" y="672" width="260" height="32" rx="6" fill="#13161B" fill-opacity="0.8"/>
+  <circle cx="400" cy="688" r="5" fill="#DC2626"/>
+  <text x="414" y="693" font-family="ui-sans-serif, system-ui" font-size="11" fill="#F5F5F7">Emergency</text>
+  <circle cx="490" cy="688" r="5" fill="#F59300"/>
+  <text x="504" y="693" font-family="ui-sans-serif, system-ui" font-size="11" fill="#F5F5F7">In progress</text>
+  <rect x="580" y="683" width="10" height="10" fill="#378ADD" transform="rotate(45 585 688)"/>
+  <text x="600" y="693" font-family="ui-sans-serif, system-ui" font-size="11" fill="#F5F5F7">Technician</text>
+
+  <!-- Bottom stats strip -->
+  <rect x="360" y="736" width="880" height="240" rx="12" fill="url(#cardGrad)" stroke="#1F232B" stroke-width="1"/>
+  <text x="384" y="768" font-family="ui-sans-serif, system-ui" font-size="11" fill="#9CA3AF" letter-spacing="2">SHIFT METRICS · LAST 8H</text>
+
+  <!-- Stat blocks -->
+  <g font-family="ui-sans-serif, system-ui">
+    <text x="400" y="816" font-size="11" fill="#6B7280" letter-spacing="1">RESOLVED</text>
+    <text x="400" y="864" font-size="44" fill="#F5F5F7" font-weight="300">7</text>
+    <text x="400" y="888" font-size="11" fill="#16A34A" font-weight="600">↑ 2 vs yesterday</text>
+
+    <text x="600" y="816" font-size="11" fill="#6B7280" letter-spacing="1">AVG RESPONSE</text>
+    <text x="600" y="864" font-size="44" fill="#F5F5F7" font-weight="300">4:12</text>
+    <text x="600" y="888" font-size="11" fill="#16A34A" font-weight="600">↓ 1:48 vs SLA</text>
+
+    <text x="820" y="816" font-size="11" fill="#6B7280" letter-spacing="1">SLA COMPLIANCE</text>
+    <text x="820" y="864" font-size="44" fill="#F5F5F7" font-weight="300">98.7%</text>
+    <text x="820" y="888" font-size="11" fill="#16A34A" font-weight="600">↑ 4.2% MoM</text>
+
+    <text x="1060" y="816" font-size="11" fill="#6B7280" letter-spacing="1">TECH UTILIZATION</text>
+    <text x="1060" y="864" font-size="44" fill="#F5F5F7" font-weight="300">72%</text>
+    <text x="1060" y="888" font-size="11" fill="#F59300" font-weight="600">→ Target 70-80%</text>
+  </g>
+
+  <!-- Right panel: Selected alert detail -->
+  <rect x="1256" y="200" width="320" height="776" rx="12" fill="url(#cardGrad)" stroke="#DC262640" stroke-width="1"/>
+  <text x="1280" y="232" font-family="ui-sans-serif, system-ui" font-size="11" fill="#DC2626" letter-spacing="2" font-weight="700">SELECTED · #EM-2840</text>
+  
+  <rect x="1272" y="248" width="288" height="4" rx="2" fill="#DC2626"/>
+  
+  <text x="1280" y="286" font-family="ui-sans-serif, system-ui" font-size="18" fill="#F5F5F7" font-weight="600">Prestige Cosmopolitan</text>
+  <text x="1280" y="308" font-family="ui-sans-serif, system-ui" font-size="13" fill="#9CA3AF">Tower 3 · Lift C4</text>
+
+  <!-- Status badge -->
+  <rect x="1280" y="328" width="200" height="32" rx="16" fill="#DC262620" stroke="#DC2626" stroke-width="1"/>
+  <circle cx="1296" cy="344" r="4" fill="#DC2626">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1308" y="348" font-family="ui-sans-serif, system-ui" font-size="12" fill="#FECACA" font-weight="600">STUCK · 2 PASSENGERS</text>
+
+  <!-- Timer -->
+  <text x="1280" y="400" font-family="ui-sans-serif, system-ui" font-size="10" fill="#6B7280" letter-spacing="2">TIME ELAPSED</text>
+  <text x="1280" y="444" font-family="ui-monospace, Menlo, monospace" font-size="40" fill="#DC2626" font-weight="600">00:02:41</text>
+
+  <!-- Details -->
+  <g font-family="ui-sans-serif, system-ui" font-size="12">
+    <line x1="1280" y1="476" x2="1552" y2="476" stroke="#1F232B"/>
+    <text x="1280" y="500" fill="#6B7280">Lift Model</text><text x="1552" y="500" text-anchor="end" fill="#F5F5F7">Nibav V60 Vacuum</text>
+    <text x="1280" y="524" fill="#6B7280">Installed</text><text x="1552" y="524" text-anchor="end" fill="#F5F5F7">Mar 2023</text>
+    <text x="1280" y="548" fill="#6B7280">Last Service</text><text x="1552" y="548" text-anchor="end" fill="#F5F5F7">14 days ago</text>
+    <text x="1280" y="572" fill="#6B7280">Warranty</text><text x="1552" y="572" text-anchor="end" fill="#16A34A" font-weight="600">Active</text>
+    <line x1="1280" y1="588" x2="1552" y2="588" stroke="#1F232B"/>
+    <text x="1280" y="612" fill="#6B7280">Building Access</text><text x="1552" y="612" text-anchor="end" fill="#F5F5F7">Gate 2 · 24/7</text>
+    <text x="1280" y="636" fill="#6B7280">Security Contact</text><text x="1552" y="636" text-anchor="end" fill="#F5F5F7">+91 98••• 41</text>
+    <text x="1280" y="660" fill="#6B7280">Passenger Age</text><text x="1552" y="660" text-anchor="end" fill="#F5F5F7">Adult · Adult</text>
+  </g>
+
+  <!-- Suggested technician -->
+  <rect x="1272" y="688" width="288" height="104" rx="8" fill="#0F1115" stroke="#378ADD40" stroke-width="1"/>
+  <text x="1288" y="712" font-family="ui-sans-serif, system-ui" font-size="10" fill="#85B7EB" letter-spacing="2" font-weight="700">ALGORITHMIC SUGGESTION</text>
+  <text x="1288" y="738" font-family="ui-sans-serif, system-ui" font-size="15" fill="#F5F5F7" font-weight="600">T · MANOJ KUMAR</text>
+  <text x="1288" y="758" font-family="ui-sans-serif, system-ui" font-size="12" fill="#9CA3AF">2.1 km · ETA 6 min · V60 certified</text>
+  <rect x="1288" y="766" width="80" height="4" rx="2" fill="#1F232B"/>
+  <rect x="1288" y="766" width="64" height="4" rx="2" fill="#378ADD"/>
+  <text x="1376" y="774" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#6B7280">Match 80%</text>
+
+  <!-- Dispatch button -->
+  <rect x="1272" y="808" width="288" height="56" rx="10" fill="#DC2626"/>
+  <text x="1416" y="842" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="14" fill="#FFFFFF" font-weight="700">DISPATCH MANOJ  →</text>
+
+  <!-- Secondary -->
+  <rect x="1272" y="880" width="136" height="44" rx="8" fill="#13161B" stroke="#2A2F38" stroke-width="1"/>
+  <text x="1340" y="907" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="12" fill="#F5F5F7">Call passenger</text>
+  <rect x="1424" y="880" width="136" height="44" rx="8" fill="#13161B" stroke="#2A2F38" stroke-width="1"/>
+  <text x="1492" y="907" text-anchor="middle" font-family="ui-sans-serif, system-ui" font-size="12" fill="#F5F5F7">Escalate</text>
+</svg>
